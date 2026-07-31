@@ -1,0 +1,37 @@
+name = "Rahul"
+print(name)
+print(type(name))
+age = 31
+print(age)
+print(type(age))
+height = 5.9
+print(height)
+print(type(height))
+student = True
+print(student)
+print(type(student))
+age = input("Enter age: ")
+print(age)
+print(type(age))
+age = int(input("Enter age: "))
+print(age)
+print(type(age))
+height = float(input("Enter Height: "))
+print(height)
+print(type(height))
+age = 31
+print(str(age))
+name = input("Enter Name: ")
+age = int(input("Enter age: "))
+fees = float(input("Enter fees: "))
+print("---------student---------")
+print("Name: ", name)
+print("Age: ", age)
+print("Fees: ", fees)
+
+print(type(name))
+print(type(age))
+print(type(fees))
+num1 = int(input("First Number: "))
+num2 = int(input("Second Number: "))
+print(num1+num2)

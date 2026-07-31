@@ -1,0 +1,6 @@
+name= input("Rahul: ")
+age= input(31)
+city= input("Gorakhpur: ")
+print("Welcome:", name)
+print("Age :", age)
+print("City :", city)

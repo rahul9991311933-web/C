@@ -1,0 +1,5 @@
+print("Mera Name: Rahul H")
+print("Age: 31")
+print("City: Gokrahpur")
+print("Goal: White Hat Hacker")
+print("Main Roj Python Seekhunga")

@@ -1,0 +1,7 @@
+name = input("Enter your name: ")
+course = input("Enter your course: ")
+fees = input("Enter fees: ")
+print("-------Student Details")
+print("Name:", name)
+print("Course:", course)
+print("Fees:", fees)
